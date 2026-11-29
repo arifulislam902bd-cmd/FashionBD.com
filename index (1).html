@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FashionBD.com | Fashion & Beauty in Bangladesh</title>
+<meta name="description" content="Shop fashion, makeup, skincare and perfumes in Bangladesh. Order on WhatsApp. Cash on Delivery.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--iv:#FBF8F2;--ink:#14110F;--gold:#B8975A;--gd:#8E7340;--sand:#F1EAE0;--mu:#6B645C}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--iv);color:var(--ink);font-family:Jost,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .5em}h1{font-size:clamp(2.6rem,8vw,5rem)}h2{font-size:clamp(2rem,5vw,2.8rem)}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}a{color:inherit}
+.bar{background:var(--ink);color:var(--iv);text-align:center;font-size:.8rem;padding:7px}
+header{position:sticky;top:0;background:rgba(251,248,242,.96);border-bottom:1px solid var(--sand);z-index:5}
+.n{display:flex;justify-content:space-between;align-items:center;height:64px}.lg{font:600 1.7rem "Cormorant Garamond",serif;text-decoration:none}.lg b{color:var(--gold)}
+nav a{margin-left:18px;text-decoration:none;font-size:.95rem}nav a:hover{color:var(--gd)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;background:var(--ink);color:var(--iv);text-decoration:none;border:1px solid var(--ink);font:500 .95rem Jost;cursor:pointer}
+.btn:hover{background:var(--gd);border-color:var(--gd)}.btn.o{background:none;color:var(--ink)}.btn.o:hover{background:var(--ink);color:var(--iv)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:60px 0}.hero p{color:var(--mu);max-width:430px}.hero .b{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.art{display:grid;grid-template-columns:1fr 1fr;gap:10px}.art div{aspect-ratio:3/4;background:#D9C4B0}.art div:last-child{background:#EAD9B8;margin-top:36px}
+section{padding:50px 0}.alt{background:var(--sand)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px 14px}
+.c{display:block;aspect-ratio:3/2;display:grid;place-items:center;background:#fff;border:1px solid var(--sand);text-decoration:none;font:600 1.5rem "Cormorant Garamond",serif}.c:hover{border-color:var(--gold)}
+.im{aspect-ratio:3/4;display:grid;place-items:center;font:600 3.5rem "Cormorant Garamond",serif;color:rgba(20,17,15,.18)}
+.p h3{font:500 .95rem Jost;margin:.6em 0 .1em}.p span{color:var(--gd)}.p .btn{width:100%;margin-top:8px;min-height:44px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}form{display:grid;gap:10px}
+input,textarea{min-height:48px;padding:10px 12px;border:1px solid #c8bfb1;background:#fff;font:1rem Jost;width:100%}
+footer{background:var(--ink);color:#d8d0c4;padding:26px 0;font-size:.9rem}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.fab{position:fixed;right:14px;bottom:14px;background:#25d366;color:#fff;padding:0 18px;min-height:50px;display:flex;align-items:center;border-radius:30px;text-decoration:none;font-weight:500;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+@media(max-width:760px){nav a:not(.k){display:none}.hero,.two{grid-template-columns:1fr}.hero{padding:34px 0}}
+</style></head><body>
+<div class="bar">Cash on Delivery across Bangladesh</div>
+<header><div class="w n"><a class="lg" href="#">Fashion<b>BD</b>.com</a><nav><a href="#shop">Shop</a><a href="#products">Products</a><a href="#about">About</a><a class="k" href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="w hero"><div><h1>Dressed well. Looking radiant.</h1><p>Clothing, bags, shoes, makeup, skincare and perfumes, delivered to your door.</p>
+<div class="b"><a class="btn" href="#products">Shop now</a><a class="btn o" id="w1" href="#" target="_blank" rel="noopener">Order on WhatsApp</a></div></div>
+<div class="art" aria-hidden="true"><div></div><div></div></div></div>
+<section id="shop" class="alt"><div class="w"><h2>Shop by category</h2><div class="g" id="cats"></div></div></section>
+<section id="products"><div class="w"><h2>Featured products</h2><div class="g" id="pl"></div></div></section>
+<section id="about" class="alt"><div class="w"><h2>About FashionBD.com</h2><p style="max-width:620px">We sell fashion and beauty products to customers in Bangladesh. Order through WhatsApp or phone and pay when your order arrives.</p></div></section>
+<section id="contact"><div class="w two"><div><h2>Contact</h2><p>Phone: <a id="ph"></a><br>Email: <a id="em"></a><br><span id="ad"></span></p></div>
+<form id="f" novalidate><input name="n" placeholder="Your name" required><input name="p" placeholder="Phone" required><textarea name="m" placeholder="What would you like to order?" required></textarea><p id="e" role="alert" style="color:#b42318;margin:0"></p><button class="btn">Send on WhatsApp</button></form></div></section>
+</main>
+<footer><div class="w">© 2026 FashionBD.com</div></footer>
+<a class="fab" id="w2" href="#" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+/* EDIT THESE */
+const C={wa:"8801XXXXXXXXX",phone:"+880 1XXX-XXXXXX",email:"info@example.com",address:"Dhaka, Bangladesh"};
+const cats=["Women","Men","Kids","Makeup","Skincare","Perfumes","Bags","Shoes"];
+const items=[["Premium Cotton T-Shirt",1480,"#E6DCCB"],["Women's Luxury Dress",8900,"#D9C4B0"],["Designer Handbag",12900,"#C9B79C"],["Matte Lipstick",1650,"#C9A29A"],["Vitamin C Serum",2050,"#EAD9B8"],["Premium Perfume",9800,"#CDB98F"]];
+const wa=t=>`https://wa.me/${C.wa}?text=${encodeURIComponent(t)}`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("cats").innerHTML=cats.map(c=>`<a class="c" target="_blank" rel="noopener" href="${wa("I want to see "+c)}">${c}</a>`).join("");
+document.getElementById("pl").innerHTML=items.map(([n,p,t])=>`<article class="p"><div class="im" style="background:${t}">${esc(n[0])}</div><h3>${esc(n)}</h3><span>৳${p.toLocaleString("en-BD")}</span><a class="btn o" target="_blank" rel="noopener" href="${wa("I want to order: "+n+" (৳"+p+")")}">Order on WhatsApp</a></article>`).join("");
+document.getElementById("w1").href=document.getElementById("w2").href=wa("Hello FashionBD, I need help with an order.");
+ph.textContent=C.phone;ph.href="tel:"+C.phone.replace(/[\s-]/g,"");em.textContent=C.email;em.href="mailto:"+C.email;ad.textContent=C.address;
+f.onsubmit=x=>{x.preventDefault();const d=new FormData(f),n=d.get("n").trim(),p=d.get("p").trim(),m=d.get("m").trim();
+ if(n.length<2||p.length<8||m.length<4){e.textContent="Please fill in all fields.";return}e.textContent="";open(wa(`${n} (${p}): ${m}`),"_blank")};
+</script></body></html>

@@ -1,6 +1,6 @@
 /* FashionBD.com - script.js (no libraries, free) */
 // ===== EDIT THESE =====
-const C={wa:"8801XXXXXXXXX",phone:"+880 1XXX-XXXXXX",email:"info@example.com",address:"Dhaka, Bangladesh",delivery:{dhaka:70,other:130}};
+const C={wa:"8801884492902",phone:"+880 1884492902",email:"arifulislam902bd@gmail.com",address:"Chandina, Cumilla, Bangladesh",delivery:{Cumilla:70,other:130}};
 const PRODUCTS=[
  {id:1,name:"Premium Cotton T-Shirt",cat:"Men",price:1480,tone:"#E6DCCB"},
  {id:2,name:"Women's Luxury Dress",cat:"Women",price:8900,tone:"#D9C4B0"},
